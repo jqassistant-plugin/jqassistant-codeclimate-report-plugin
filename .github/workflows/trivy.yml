@@ -4,7 +4,7 @@ name: Trivy vulnerability issues
 on:
   push:
     branches:
-      - "master"
+      - "main"
   schedule:
     # Twice daily on the default branch, in UTC.
     - cron: "12 0 * * *"
